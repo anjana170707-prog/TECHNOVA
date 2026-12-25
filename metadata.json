@@ -1,0 +1,6 @@
+{
+  "name": "TECHNOVA",
+  "description": "Developer Community & Social Learning Platform — Build. Share. Learn. Grow Together.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
